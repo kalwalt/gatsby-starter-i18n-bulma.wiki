@@ -6,5 +6,5 @@ Here You can find some informations about **gatsby-starter-i18n-bulma**. This st
 
 1. [Getting started](https://github.com/kalwalt/gatsby-starter-i18n-bulma/wiki/1.-Getting-started)
 2. [Configuring the starter](https://github.com/kalwalt/gatsby-starter-i18n-bulma/wiki/2.-Configuring-the-starter)
-3. Adding other languages
+3. [Adding other languages](https://github.com/kalwalt/gatsby-starter-i18n-bulma/wiki/3.-Adding-other-languages)
 
